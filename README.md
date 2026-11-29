@@ -30,3 +30,7 @@ An interactive science-museum experience for 10th-grade New York State Regents C
 - Progress is saved only in each student's own browser.
 
 To use it, open `index.html`, or enable GitHub Pages for this repository.
+## Printing a completed lab
+
+The **Print lab report** button (top of the page) asks for the student name, class/period, and teacher, then prints a report: a cover page (section checklist, results summary, signature line) followed by every section with the student’s answers. Choose **Save as PDF** as the printer to submit it online (e.g., Google Classroom). A summary-only option prints just the cover page.
+
